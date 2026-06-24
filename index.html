@@ -1,0 +1,386 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Training Studio - Premium Fitness & Gym Classes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav class="container desktop-menu">
+      <!-- Logo -->
+      <h1 class="logo">Training <span>Studio</span></h1>
+      
+      <!-- Desktop Navigation -->
+      <ul class="menus-link">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">PROGRAMS</a></li>
+        <li><a href="#classes">CLASSES</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><button class="sign-up">SIGN UP</button></li>
+      </ul>
+
+      <!-- Mobile Menu Toggle -->
+      <div class="mobile-toggle" id="mobileToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Menu -->
+    <nav class="mobile-menu" id="mobileMenu">
+      <ul class="mobile-menus-link">
+        <li><a href="#home">HOME</a></li>
+        <li><a href="#about">PROGRAMS</a></li>
+        <li><a href="#classes">CLASSES</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+        <li><button class="sign-up">SIGN UP</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <video autoplay muted loop playsinline class="hero-video">
+      <source src="images/gym-video.mp4" type="video/mp4" />
+    </video>
+    <div class="container">
+      <h1>EASY WITHOUT <span>GYM</span></h1>
+      <p class="hero-subtitle">Start Your Fitness Journey Today</p>
+      <button class="btn" onclick="document.getElementById('about').scrollIntoView({behavior: 'smooth'})">BECOME A MEMBER</button>
+    </div>
+  </section>
+
+  <!-- Programs Section -->
+  <section class="container about" id="about">
+    <div class="about-heading">
+      <h2>Choose Your <span>Program</span></h2>
+      <img src="images/line-dec.png" alt="decorative line" />
+      <p>
+        Training Studio offers world-class fitness programs designed for every level. 
+        From beginners to advanced athletes, find the perfect program for your goals.
+      </p>
+    </div>
+    
+    <div class="about-boxes">
+      <!-- Program Box 1 -->
+      <div class="program">
+        <div class="program-icon">
+          <img src="images/tabs-first-icon.png" alt="Basic Fitness icon" />
+        </div>
+        <div class="program-content">
+          <h3>Basic Fitness</h3>
+          <p>
+            Perfect for beginners. Build a strong foundation with our comprehensive 
+            basic fitness training program designed to get you started on the right track.
+          </p>
+          <a href="#" class="discover-btn">DISCOVER MORE</a>
+        </div>
+      </div>
+
+      <!-- Program Box 2 -->
+      <div class="program">
+        <div class="program-icon">
+          <img src="images/tabs-first-icon.png" alt="Advanced Muscle Training icon" />
+        </div>
+        <div class="program-content">
+          <h3>Advanced Muscle Course</h3>
+          <p>
+            Take your training to the next level. Our advanced muscle building program 
+            focuses on strength, hypertrophy, and athletic performance.
+          </p>
+          <a href="#" class="discover-btn">DISCOVER MORE</a>
+        </div>
+      </div>
+
+      <!-- Program Box 3 -->
+      <div class="program">
+        <div class="program-icon">
+          <img src="images/tabs-first-icon.png" alt="Gym Training icon" />
+        </div>
+        <div class="program-content">
+          <h3>New Gym Training</h3>
+          <p>
+            Complete gym training program using state-of-the-art equipment and 
+            personalized coaching to maximize your results.
+          </p>
+          <a href="#" class="discover-btn">DISCOVER MORE</a>
+        </div>
+      </div>
+
+      <!-- Program Box 4 -->
+      <div class="program">
+        <div class="program-icon">
+          <img src="images/tabs-first-icon.png" alt="Yoga Training icon" />
+        </div>
+        <div class="program-content">
+          <h3>Yoga Training</h3>
+          <p>
+            Find balance and flexibility. Our yoga program combines traditional techniques 
+            with modern wellness practices for mind and body harmony.
+          </p>
+          <a href="#" class="discover-btn">DISCOVER MORE</a>
+        </div>
+      </div>
+
+      <!-- Program Box 5 -->
+      <div class="program">
+        <div class="program-icon">
+          <img src="images/tabs-first-icon.png" alt="Basic Muscle Training icon" />
+        </div>
+        <div class="program-content">
+          <h3>Basic Muscle Course</h3>
+          <p>
+            Build lean muscle mass with our fundamental muscle training course. 
+            Ideal for those looking to develop strength and definition.
+          </p>
+          <a href="#" class="discover-btn">DISCOVER MORE</a>
+        </div>
+      </div>
+
+      <!-- Program Box 6 -->
+      <div class="program">
+        <div class="program-icon">
+          <img src="images/tabs-first-icon.png" alt="Body Building Course icon" />
+        </div>
+        <div class="program-content">
+          <h3>Body Building Course</h3>
+          <p>
+            Professional bodybuilding program with advanced techniques, nutrition guidance, 
+            and competition-level training strategies.
+          </p>
+          <a href="#" class="discover-btn">DISCOVER MORE</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="blog">
+    <div class="blog-content">
+      <h2>Don't <span>Think</span>, Begin <span>Today</span>!</h2>
+      <p>
+        Transform your body and mind with our proven training programs. 
+        Join thousands of members who've achieved their fitness goals with Training Studio.
+      </p>
+      <button class="btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+        BECOME A MEMBER
+      </button>
+    </div>
+  </section>
+
+  <!-- Classes Section -->
+  <section class="class-section" id="classes">
+    <div class="container">
+      <div class="about-heading">
+        <h2>OUR <span>CLASSES</span></h2>
+        <img src="images/line-dec.png" alt="decorative line" />
+        <p>
+          Explore our diverse range of training classes led by certified instructors. 
+          Each class is designed to deliver maximum results and keep you motivated.
+        </p>
+      </div>
+
+      <div class="class-info">
+        <div class="boxes">
+          <div class="box active-class" onclick="selectClass(this)">
+            <img src="images/tabs-first-icon.png" alt="icon" />
+            First Training Class
+          </div>
+          <div class="box" onclick="selectClass(this)">
+            <img src="images/tabs-first-icon.png" alt="icon" />
+            Second Training Class
+          </div>
+          <div class="box" onclick="selectClass(this)">
+            <img src="images/tabs-first-icon.png" alt="icon" />
+            Third Training Class
+          </div>
+          <div class="box" onclick="selectClass(this)">
+            <img src="images/tabs-first-icon.png" alt="icon" />
+            Fourth Training Class
+          </div>
+          <button class="box view-all-btn" onclick="document.getElementById('schedule').scrollIntoView({behavior: 'smooth'})">
+            View All Schedules
+          </button>
+        </div>
+
+        <div class="box-pro">
+          <img src="images/training-image-01.jpg" alt="First Training Class" />
+          <h2>First Training Class</h2>
+          <p>
+            Get started with our foundational training class. This class is perfect for 
+            beginners and focuses on proper form, building endurance, and establishing 
+            healthy fitness habits. Our certified instructors provide personalized guidance 
+            to ensure you get the most out of every session.
+          </p>
+          <button>View Schedule</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule Section -->
+  <section class="content-table" id="schedule">
+    <div class="class">
+      <div class="about-heading">
+        <h2>Classes <span>Schedule</span></h2>
+        <img src="images/line-dec.png" alt="decorative line" />
+        <p>
+          Check our weekly schedule and find the perfect time for your training. 
+          Classes run throughout the day to fit your busy lifestyle.
+        </p>
+      </div>
+    </div>
+
+    <div class="schedule-container">
+      <ul class="schedule-filter">
+        <li class="active" data-day="monday">Monday</li>
+        <li>/</li>
+        <li class="day-link" data-day="tuesday">Tuesday</li>
+        <li>/</li>
+        <li class="day-link" data-day="wednesday">Wednesday</li>
+        <li>/</li>
+        <li class="day-link" data-day="thursday">Thursday</li>
+        <li>/</li>
+        <li class="day-link" data-day="friday">Friday</li>
+      </ul>
+
+      <div class="table-wrapper">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Class Name</th>
+              <th>Time</th>
+              <th>Instructor</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Fitness Class</td>
+              <td>10:00 AM - 11:30 AM</td>
+              <td>William G. Stewart</td>
+            </tr>
+            <tr>
+              <td>Muscle Training</td>
+              <td>12:00 PM - 1:30 PM</td>
+              <td>Paul D. Newman</td>
+            </tr>
+            <tr>
+              <td>Body Building</td>
+              <td>2:00 PM - 3:30 PM</td>
+              <td>Bret D. Bowers</td>
+            </tr>
+            <tr>
+              <td>Yoga Training Class</td>
+              <td>4:00 PM - 5:00 PM</td>
+              <td>Hector T. Dagles</td>
+            </tr>
+            <tr>
+              <td>Advanced Training</td>
+              <td>6:00 PM - 7:30 PM</td>
+              <td>Bret D. Bowers</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="about-heading">
+        <h2>GET IN <span>TOUCH</span></h2>
+        <img src="images/line-dec.png" alt="decorative line" />
+        <p>
+          Have questions? We'd love to hear from you. Reach out and let us help you 
+          start your fitness journey or answer any questions about our programs.
+        </p>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-info">
+          <div class="info-box">
+            <h3>📍 Location</h3>
+            <p>123 Fitness Street<br>New York, NY 10001</p>
+          </div>
+          <div class="info-box">
+            <h3>📞 Phone</h3>
+            <p><a href="tel:+12125551234">(212) 555-1234</a></p>
+          </div>
+          <div class="info-box">
+            <h3>✉️ Email</h3>
+            <p><a href="mailto:info@trainingstudio.com">info@trainingstudio.com</a></p>
+          </div>
+          <div class="info-box">
+            <h3>⏰ Hours</h3>
+            <p>Mon - Fri: 6 AM - 10 PM<br>Sat - Sun: 8 AM - 8 PM</p>
+          </div>
+        </div>
+
+        <form class="contact-form">
+          <input type="text" placeholder="Your Name" required aria-label="Name" />
+          <input type="email" placeholder="Your Email" required aria-label="Email" />
+          <input type="phone" placeholder="Your Phone" aria-label="Phone" />
+          <textarea placeholder="Your Message" rows="5" required aria-label="Message"></textarea>
+          <button type="submit" class="btn">SEND MESSAGE</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>Training Studio</h4>
+          <p>Your premium fitness destination. Transform your body, elevate your mind.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="Twitter">𝕏</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">Programs</a></li>
+            <li><a href="#classes">Classes</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Programs</h4>
+          <ul>
+            <li><a href="#">Basic Fitness</a></li>
+            <li><a href="#">Advanced Muscle</a></li>
+            <li><a href="#">Yoga Training</a></li>
+            <li><a href="#">Body Building</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h4>Newsletter</h4>
+          <p>Subscribe to get fitness tips and updates.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email" required aria-label="Email" />
+            <button type="submit" aria-label="Subscribe">→</button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Training Studio. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
